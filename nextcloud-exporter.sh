@@ -26,5 +26,4 @@ docker run -d \
     -p 9205:9205 \
     -e NEXTCLOUD_AUTH_TOKEN="" \
     -e NEXTCLOUD_SERVER="http://192.168.1.109" \
-    -e NEXTCLOUD_TLS_SKIP_VERIFY="true" \
     xperimental/nextcloud-exporter:$VERSION
